@@ -1,5 +1,7 @@
 # opdsdir — OPDS per-catalog download directory & encryption
 
+[![Release](https://github.com/ko-toolbox/opdsdir.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/opdsdir.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/opdsdir.koplugin?label=version)](https://github.com/ko-toolbox/opdsdir.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 > ⚠️ **Not stable — tested on Kobo only.** This plugin monkey-patches KOReader's internal OPDS browser. It may break if KOReader updates the functions it overrides. Use at your own risk and check the [Known limitations](#known-limitations) section before installing.
 
 ---
@@ -18,7 +20,7 @@ KOReader's built-in OPDS browser uses a single global download folder for all ca
 
 ## Installation
 
-1. Download [`opdsdir.zip`](https://github.com/t2ym5u/koreader-plugins/raw/master/dist/opdsdir.zip)
+1. Download [`opdsdir.zip`](https://github.com/ko-toolbox/koreader-plugins/raw/master/dist/opdsdir.zip)
 2. Extract into your KOReader `plugins/` directory — you should get `plugins/opdsdir.koplugin/`
 3. Restart KOReader
 
